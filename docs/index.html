@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PARTEX: Confidence-based seismic reliability of a scoured bridge pier under partial exchangeability with multi-source validation tests</title>
+<meta name="description" content="PARTEX states the confidence in a computed failure probability from the validation tests that are available, with the untested system related to the tests of its own kind.">
+<meta name="author" content="Tadesse G. Wakjira">
+<meta name="keywords" content="reliability, validation, confidence level, prediction interval, imprecise probability, bridge pier, scour, pile group">
+<link rel="canonical" href="https://twakjira.github.io/PARTEX/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="PARTEX: Confidence-based seismic reliability of a scoured bridge pier under partial exchangeability with multi-source validation tests">
+<meta property="og:description" content="PARTEX states the confidence in a computed failure probability from the validation tests that are available, with the untested system related to the tests of its own kind.">
+<meta property="og:url" content="https://twakjira.github.io/PARTEX/">
+<meta property="og:image" content="https://twakjira.github.io/PARTEX/assets/fig01_overview.jpg">
+<meta property="og:site_name" content="PARTEX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="PARTEX: Confidence-based seismic reliability of a scoured bridge pier under partial exchangeability with multi-source validation tests">
+<meta name="twitter:description" content="PARTEX states the confidence in a computed failure probability from the validation tests that are available, with the untested system related to the tests of its own kind.">
+<meta name="twitter:image" content="https://twakjira.github.io/PARTEX/assets/fig01_overview.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/app.js" defer></script>
+</head>
+<body>
+
+<nav class="topnav" aria-label="Sections">
+  <div class="topnav-inner">
+    <a class="brand" href="#top">PARTEX</a>
+    <div class="navlinks">
+      <a class="navlink" href="#abstract">Abstract</a>
+      <a class="navlink" href="#method">Method</a>
+      <a class="navlink" href="#results">Results</a>
+      <a class="navlink" href="#explore">Explore</a>
+      <a class="navlink" href="#code">Code</a>
+      <a class="navlink" href="#citation">Citation</a>
+    </div>
+  </div>
+</nav>
+
+<header class="section title-section fadein" id="top">
+  <h1 class="project-title">
+    <span class="accent">PARTEX</span>: Confidence-based seismic reliability of a scoured bridge pier under partial exchangeability with multi-source validation tests
+  </h1>
+  <div class="authors">
+    <a href="https://www.ai4riselab.com" target="_blank" rel="noopener">Tadesse G. Wakjira</a><sup>1</sup>
+  </div>
+  <div class="affiliations">
+    <span><sup>1</sup>Kennesaw State University</span>
+  </div>
+  <div class="buttons-row">
+    <a class="pill pill-paper pill-disabled" href="#" onclick="return false;" aria-disabled="true"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>Paper</a>
+    <a class="pill pill-method" href="#method"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>Method</a>
+    <a class="pill pill-method" href="#results"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/></svg>Results</a>
+    <a class="pill pill-method" href="#explore"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5L5 20"/></svg>Explore</a>
+    <a class="pill pill-code" href="https://github.com/twakjira/PARTEX" target="_blank" rel="noopener noreferrer"><svg class="pill-icon" viewBox="0 0 16 16" aria-hidden="true" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>Code</a>
+    <a class="pill pill-data" href="https://github.com/twakjira/PARTEX#data" target="_blank" rel="noopener noreferrer"><svg class="pill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>Data</a>
+  </div>
+</header>
+
+<main>
+
+<section class="section reveal" id="abstract">
+  <h2>Abstract</h2>
+  <p class="abstract-text">Numerical models of safety critical systems are validated against tests of components and subsystems, and the complete system is rarely tested. PARTEX relates the untested system to the subsystem tests in location and to all tests in variation. The resulting bound of the failure probability has a proved coverage probability without a prior distribution. For a reinforced concrete bridge pier on a pile group, the confidence level that pile yielding satisfies the performance objective decreases from 0.93 to 0.76 when pile group tests provide the location of the soil factor.</p>
+  <div class="metric-row">
+    <div class="metric-card primary"><div class="value">0.954</div><div class="desc">smallest coverage probability of the proposed bound under a shift of 1.0 between the test levels</div></div>
+    <div class="metric-card"><div class="value">0.694</div><div class="desc">for the exchangeable bound under the same shift</div></div>
+    <div class="metric-card accent-green"><div class="value">0.93 to 0.76</div><div class="desc">confidence level for pile yielding without scour, before and after the pile group tests are used</div></div>
+    <div class="metric-card"><div class="value">81</div><div class="desc">simulated scenarios with 10,000 replications each</div></div>
+  </div>
+</section>
+
+<section class="section reveal" id="method">
+  <h2>Method</h2>
+  <figure class="architecture">
+    <img src="assets/fig01_overview.jpg" width="1600" height="1335" alt="Overview of the method">
+    <figcaption class="caption">Overview of the method: the pier, the validation tests by level, and the nested intervals.</figcaption>
+  </figure>
+  <div class="module-list">
+    <p><strong>M1. Model factors.</strong> The ratio of the measured to the calculated response is quantified for the column, the soil, and the scour depth from 19 validation tests.</p>
+    <p><strong>M2. Partial exchangeability.</strong> The model factor of the untested system has the mean of the subsystem tests and the variance of all tests.</p>
+    <p><strong>M3. Prediction interval.</strong> A Student interval with a proved coverage probability, without a prior distribution.</p>
+    <p><strong>M4. Departure of the system.</strong> The coverage probability under a shift or a larger variance of the system is given in closed form.</p>
+    <p><strong>M5. Simultaneous statement.</strong> The intervals are propagated through 19,680 time history analyses to the confidence level of satisfying a performance objective at every scour depth.</p>
+    <p><strong>M6. Record uncertainty.</strong> The finite number of ground motion records is included through a calibrated likelihood bound.</p>
+  </div>
+</section>
+
+<section class="section reveal" id="results">
+  <h2>Results</h2>
+  <p class="lead">The nominal confidence level is 0.90. The performance objective is one in 2,500 per year.</p>
+
+  <h3 class="results-subhead">Coverage probability under a shift between the test levels</h3>
+  <div class="table-wrap">
+    <table data-sortable>
+      <thead>
+        <tr class="group"><th></th><th colspan="3">Smallest coverage probability, pile yielding</th></tr>
+        <tr><th>Method</th><th>No shift</th><th>Shift of 0.57</th><th>Shift of 1.0</th></tr>
+      </thead>
+      <tbody>
+        <tr class="proposed"><td>Proposed bound, tests grouped by level</td><td>0.972</td><td>0.960</td><td>0.954</td></tr>
+        <tr><td>Bayesian, level means, uniform prior</td><td>0.982</td><td>0.968</td><td>0.964</td></tr>
+        <tr><td>Bayesian, level means, half normal prior</td><td>0.977</td><td>0.924</td><td>0.876</td></tr>
+        <tr><td>Exchangeable bound, all tests pooled</td><td>0.962</td><td>0.895</td><td>0.837</td></tr>
+        <tr><td>Bayesian, all tests pooled, uniform prior</td><td>0.980</td><td>0.914</td><td>0.858</td></tr>
+        <tr><td>Bayesian, all tests pooled, half normal prior</td><td>0.969</td><td>0.890</td><td>0.798</td></tr>
+        <tr><td>Exchangeable bound, single piles only</td><td>0.969</td><td>0.870</td><td>0.694</td></tr>
+        <tr><td>Bayesian, single piles only, uniform prior</td><td>0.982</td><td>0.898</td><td>0.737</td></tr>
+        <tr><td>Bayesian, single piles only, half normal prior</td><td>0.973</td><td>0.864</td><td>0.673</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="results-subhead">Confidence level of satisfying the objective for pile yielding</h3>
+  <div class="table-wrap">
+    <table data-sortable>
+      <thead>
+        <tr class="group"><th></th><th colspan="4">Scour depth in pile diameters</th></tr>
+        <tr><th>Formulation</th><th>0</th><th>0.5</th><th>1</th><th>2</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Exchangeable</td><td>0.93</td><td>0.89</td><td>0.83</td><td>0.57</td></tr>
+        <tr class="proposed"><td>Partially exchangeable</td><td>0.76</td><td>0.70</td><td>0.60</td><td>0.08</td></tr>
+        <tr><td>Exchangeable, record uncertainty included</td><td>0.83</td><td>0.73</td><td>0.59</td><td>0.23</td></tr>
+        <tr class="proposed"><td>Partially exchangeable, record uncertainty included</td><td>0.52</td><td>0.34</td><td>0.16</td><td>0.00</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 class="results-subhead">Complete damage</h3>
+  <p>Annual probability in units of one per thousand. The objective of 0.4 is exceeded at every scour depth.</p>
+  <div class="table-wrap">
+    <table data-sortable data-lower="1,2,3,4">
+      <thead>
+        <tr class="group"><th></th><th colspan="4">Scour depth in pile diameters</th></tr>
+        <tr><th>Bound</th><th>0</th><th>1</th><th>2</th><th>3</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Nominal numerical model</td><td>1.04</td><td>1.05</td><td>1.06</td><td>1.09</td></tr>
+        <tr><td>Exchangeable bound</td><td>1.21</td><td>1.27</td><td>1.31</td><td>1.33</td></tr>
+        <tr class="proposed"><td>Partially exchangeable bound</td><td>1.31</td><td>1.36</td><td>1.41</td><td>1.45</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section wide reveal" id="explore">
+  <h2>Explore</h2>
+  <p class="lead">Step through the validation tests, the verification, and the results for the pier.</p>
+  <div class="viewer" id="viewer">
+    <div class="viewer-head">
+      <div class="viewer-tabs" role="tablist" aria-label="Figure groups"></div>
+      <button class="btn viewer-play" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg><span class="viewer-play-label">Play</span></button>
+    </div>
+    <div class="viewer-thumbs"></div>
+    <div class="viewer-stage"><img class="viewer-frame" alt=""></div>
+    <p class="caption viewer-caption"></p>
+  </div>
+  <p class="note hidden" id="viewer-note">The viewer could not be loaded. The full figures are shown below.</p>
+  <div class="fig-grid">
+    <figure class="architecture">
+      <img src="assets/fig02_sources.jpg" width="1600" height="842" alt="Validation tests of the three model factors with the prediction intervals of both formulations." loading="lazy">
+      <figcaption class="caption">Validation tests of the three model factors with the prediction intervals of both formulations.</figcaption>
+    </figure>
+    <figure class="architecture">
+      <img src="assets/fig05_possibility.jpg" width="1600" height="993" alt="Possibility distributions of the annual probability of failure for complete damage and pile yielding." loading="lazy">
+      <figcaption class="caption">Possibility distributions of the annual probability of failure for complete damage and pile yielding.</figcaption>
+    </figure>
+    <figure class="architecture">
+      <img src="assets/fig08_departure.jpg" width="1600" height="825" alt="Allowable shift of the system compared with the evidence of the tests." loading="lazy">
+      <figcaption class="caption">Allowable shift of the system compared with the evidence of the tests.</figcaption>
+    </figure>
+    <figure class="architecture">
+      <img src="assets/fig04_width.jpg" width="1600" height="909" alt="Comparison of the proposed bounds with the baseline models at equal coverage probability." loading="lazy">
+      <figcaption class="caption">Comparison of the proposed bounds with the baseline models at equal coverage probability.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section reveal" id="code">
+  <h2>Code</h2>
+  <div class="callout"><p><strong>Status:</strong> the code and the simulation results will be released on acceptance.</p></div>
+</section>
+
+<section class="section reveal" id="citation">
+  <h2>Citation</h2>
+<pre class="citation-block"><code>@article{wakjira2026partex,
+  title   = {Confidence-based seismic reliability of a scoured bridge
+             pier under partial exchangeability with multi-source
+             validation tests},
+  author  = {Wakjira, Tadesse G.},
+  journal = {Under Review},
+  year    = {2026}
+}</code></pre>
+</section>
+
+</main>
+
+<footer class="footer">
+  Developed by the <a href="https://www.ai4riselab.com" target="_blank" rel="noopener">AI4RISE Lab</a>
+</footer>
+
+</body>
+</html>

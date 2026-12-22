@@ -1,0 +1,54 @@
+{
+  "groups": [
+    {
+      "tag": "tests",
+      "label": "Tests",
+      "items": [
+        {
+          "img": "assets/fig01_overview.jpg",
+          "caption": "Overview of the method: the pier, the validation tests by level, and the nested intervals."
+        },
+        {
+          "img": "assets/fig02_sources.jpg",
+          "caption": "Validation tests of the three model factors with the prediction intervals of both formulations."
+        }
+      ]
+    },
+    {
+      "tag": "coverage",
+      "label": "Coverage",
+      "items": [
+        {
+          "img": "assets/fig03_departure.jpg",
+          "caption": "Coverage probability when the pier departs from the tests."
+        },
+        {
+          "img": "assets/fig04_width.jpg",
+          "caption": "Comparison of the proposed bounds with the baseline models at equal coverage probability."
+        }
+      ]
+    },
+    {
+      "tag": "pier",
+      "label": "Pier",
+      "items": [
+        {
+          "img": "assets/fig05_possibility.jpg",
+          "caption": "Possibility distributions of the annual probability of failure for complete damage and pile yielding."
+        },
+        {
+          "img": "assets/fig06_depth.jpg",
+          "caption": "Annual probability of failure versus the scour depth."
+        },
+        {
+          "img": "assets/fig07_compliance.jpg",
+          "caption": "Confidence level of satisfying the performance objective for pile yielding."
+        },
+        {
+          "img": "assets/fig08_departure.jpg",
+          "caption": "Allowable shift of the system compared with the evidence of the tests."
+        }
+      ]
+    }
+  ]
+}
